@@ -6,6 +6,9 @@ app = Flask(__name__)
 
 # Allow requests for this classroom demonstration
 CORS(app)
+@app.route("/")
+def home():
+    return "Welcome to Student Course API! The server is running successfully."
 
 # Fictional sample course data
 courses = [
